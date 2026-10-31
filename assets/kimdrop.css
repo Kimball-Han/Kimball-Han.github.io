@@ -98,3 +98,18 @@ ul,ol{padding-left:24px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
+
+/* KimDrop 1.2.0 product artwork; shared App and Kim Games layouts are unchanged. */
+.product-hero{grid-template-columns:1fr 1fr;gap:36px;padding:64px 0 72px}
+.product-hero h1{font-size:clamp(40px,4.4vw,58px);line-height:1.22}
+.product-hero .lede{font-size:17px;line-height:1.9}
+.product-visual{margin:0;min-width:0}
+.product-visual img{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 55px #17385418}
+.product-visual figcaption{font-size:12px;color:var(--muted);margin-top:14px;text-align:center}
+.product .small-print{font-size:13px;max-width:900px;margin:24px 0 0}
+.product-gallery{gap:24px}
+.product-gallery img{border-radius:18px}
+.product-gallery figcaption{font-size:15px}
+@media(max-width:900px){.product-hero{grid-template-columns:1fr;gap:30px}.product-hero .lede{max-width:700px}.product-visual{max-width:680px}.product-hero h1{font-size:clamp(36px,6vw,54px)}}
+@media(max-width:760px){.product-hero{padding:40px 0 48px}.product-gallery{grid-template-columns:1fr;max-width:310px}.product-gallery figure{margin-bottom:16px}}
+.release-note{font-size:13px;line-height:1.7;color:var(--muted);padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;margin:18px 0;max-width:680px}

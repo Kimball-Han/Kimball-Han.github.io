@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://kimball-han.github.io/kimdrop/support/">
 <link rel="icon" type="image/png" href="/assets/kimdrop/icon.png">
 <link rel="apple-touch-icon" href="/assets/kimdrop/icon.png">
-<link rel="stylesheet" href="/assets/kimdrop.css">
+<link rel="stylesheet" href="/assets/kimdrop.css?v=120-20261031">
 <meta property="og:title" content="KimDrop · 技术支持">
 <meta property="og:description" content="KimDrop 连接排查、权限说明、常见问题与开发者联系方式。">
 <meta property="og:type" content="website">
@@ -37,42 +37,25 @@
 <div class="page-head">
 <p class="eyebrow">HERE TO HELP</p>
 <h1>连接遇到问题？<br>从这里开始。</h1>
-<p class="lede">先检查同一 Wi-Fi、当前地址和 App 权限。下面是常见问题的处理方式。</p>
+<p class="lede">连接电脑、相册备份、文件互传和播放遇到问题，从这里开始。内容与 1.2.0 功能同步。</p>
 </div>
-<article class="article">
+<article class="article"><p class="release-note">App Store 当前版本为 1.1.0。本页展示即将到来的 1.2.0 功能，部分功能需更新后使用。</p>
 <div class="faq">
-<details open>
-<summary>电脑打不开地址？</summary>
-<p>确认手机与电脑连接同一个 Wi-Fi，在 iPhone 系统设置中允许 KimDrop 使用本地网络，并保持 App 在前台。请输入 App 显示的完整 http:// 地址及端口。访客网络、AP 隔离、VPN 或防火墙可能阻止设备互访；可在可信网络中调整设置后重试。地址可能随网络变化，请以 App 当前显示为准。</p>
-</details>
-<details>
-<summary>访问码失效或页面提示重新登录？</summary>
-<p>停止并重新开始共享会更新随机访问码；自动锁定、会话撤销或超时也会结束授权。请查看 iPhone 上的当前访问码并重新登录。连续输错后需等待提示的时间。</p>
-</details>
-<details>
-<summary>为什么看不到部分照片？</summary>
-<p>在 KimDrop 的“设置”中查看照片访问权限。若仅授权部分照片，浏览器只会展示可访问的照片。可在 iOS 的 App 照片权限设置中调整授权。仅存于 iCloud 的原件需要 Apple 照片服务下载，可能需要互联网连接。拒绝照片权限不影响 App 文件传输。</p>
-</details>
-<details>
-<summary>上传或删除按钮不可用？</summary>
-<p>检查“设置”中的浏览器只读、允许修改 App 文件、允许删除相册等权限。相册删除还需要在 iPhone 上确认。浏览器权限只限制浏览器操作，不限制你在 iPhone 内管理 App 文件。</p>
-</details>
-<details>
-<summary>切到后台后传输中断？</summary>
-<p>iOS 可能挂起后台 App。请在传输期间保持 KimDrop 位于前台，并等待任务完成后再离开。返回 App 后核对任务结果；未完成的文件可重试。</p>
-</details>
-<details>
-<summary>文件无法预览或视频无法播放？</summary>
-<p>能传输的文件不一定能在 App 中预览。预览与播放取决于文件格式、编码、是否损坏及系统支持。可以使用系统分享菜单交给其他已安装的 App 打开。RAR 用于解压，不提供创建 RAR 功能。</p>
-</details>
-<details>
-<summary>怎样停止连接或删除数据？</summary>
-<p>点击“停止共享”结束当前浏览器会话，也可在设置中管理会话。删除 App 内文件可移除相应本地内容；删除照片需通过系统确认。电脑已下载的副本需在电脑端删除，浏览器缓存与本地存储可通过浏览器网站数据设置清理。</p>
-</details>
-<details>
-<summary>需要注册、订阅或电脑客户端吗？</summary>
-<p>不需要注册 KimDrop 账号，不提供订阅或 App 内购买，也不需要安装电脑客户端。App Store 的发行与价格以正式上架页面为准。</p>
-</details>
+<details open><summary>电脑打不开地址？</summary><p>确认手机与电脑在同一可信 Wi-Fi，或电脑已连接手机的个人热点。在系统设置中允许 KimDrop 使用本地网络，并保持 App 在前台。输入 App 当前显示的完整 http:// 地址及端口。访客网络、AP 隔离、VPN 或防火墙可能阻止设备互访；请在可信环境中检查网络设置。</p></details>
+<details><summary>kimdropxxxx.local 打不开，怎么办？</summary><p>该地址使用局域网名称解析，部分电脑或网络可能不支持。请改用 App 同时显示的 IP 地址及端口。设置 → 服务可自定义名称；自定义名称冲突时换一个再试。切换网络后以 App 当前显示为准。</p></details>
+<details><summary>没有路由器，能用个人热点吗？</summary><p>可以。开启 iPhone 的个人热点，让电脑连接该热点，然后返回 KimDrop 开启共享。使用 App 显示的热点地址。局域网文件不经开发者云端中转；请求 iCloud 原件等 Apple 服务仍可能联网。</p></details>
+<details><summary>怎样备份手机相册？</summary><p>电脑连接后进入“手机相册”，按相册、日期或类型筛选，再打开“相册导出助手”。为当前筛选或选中资源生成计划，按月分包下载照片和视频原件，以及 Live Photo 的静态原图与配对视频。失败项可单独重试。</p></details>
+<details><summary>“确认已保存”会自动检查电脑上的文件吗？</summary><p>不会。请先保存并核对实际文件，再确认导出记录。后续增量导出会跳过已确认且未改变的资源。记录保存在手机，不能代替文件完整性检查。相册备份由你手动发起，不提供自动、定时或后台备份。</p></details>
+<details><summary>为什么看不到部分照片或原件下载失败？</summary><p>只授权部分照片时，浏览器仅展示允许访问的资源。可在系统设置中调整 KimDrop 的照片权限。仅存于 iCloud 的原件可能需要 Apple 照片服务联网下载；失败后检查网络和权限，再重试。拒绝照片权限不影响 App 文件传输。</p></details>
+<details><summary>如何传整个文件夹或批量下载？</summary><p>在电脑的 App 文件页面选择或拖入文件夹，上传会保留目录层级。多选文件和文件夹后下载，可生成一个 ZIP。拖入文件夹、文件预览和媒体播放的兼容性取决于浏览器能力。</p></details>
+<details><summary>上传中断、切到后台或锁屏了？</summary><p>iOS 可能挂起后台 App，请保持 KimDrop 在前台。支持分块的大批量上传可自动重连续传，失败时点“继续上传”；刷新后可能需要重新选择同一文件。小批量未完成时可重试。请核对最终任务结果。</p></details>
+<details><summary>怎样导入四六级听力、播放音频和视频？</summary><p>把电脑上已有的音频或视频传到 KimDrop 的文件空间，打开兼容文件即可播放。手机本地音频支持后台播放、锁屏和控制中心操作。同名 LRC 文件放在同一文件夹可显示同步文本。KimDrop 不附带四、六级题库或听力内容。</p></details>
+<details><summary>视频或压缩包打不开？</summary><p>能传输的文件不一定能直接预览或播放。支持情况取决于格式、编码、文件完整性和系统能力；可通过系统分享交给其他已安装的 App 打开。RAR 用于解压，不提供创建 RAR 功能。</p></details>
+<details><summary>系统分享发送后，内容在哪里？</summary><p>在其他 App 的分享菜单里选择 KimDrop，发送到随记或选定文件夹后，再打开 KimDrop 完成导入。导入失败的内容保留到下次重试；目标文件夹已删除时，文件保存到 App 文件根目录。</p></details>
+<details><summary>删除随记消息，会把文件一起删掉吗？</summary><p>删除附件消息时，“同时删除文件”默认不勾选，未勾选会保留原文件。勾选后会删除文件，其他引用会显示“文件已删除”。清空聊天记录前请查看二次确认中的范围。随记不再提供按时间清理附件的功能。</p></details>
+<details><summary>删除的 App 文件能恢复吗？</summary><p>App 与 Web 文件管理删除的文件、文件夹先进入回收站，保留 30 天后自动彻底删除。可在 App 文件页菜单或 Web 文件工具栏恢复，也可提前永久删除。相册照片由系统处理，电脑下载副本需另行管理。</p></details>
+<details><summary>上传或删除按钮不可用，或访问码失效？</summary><p>检查只读访问、文件修改和相册删除权限。相册删除还需手机确认。请使用手机当前显示的访问码；自动锁定、会话撤销或超时可能需要重新授权。连续输错时，等待页面提示的重试时间。</p></details>
+<details><summary>电脑端要安装软件或注册账号吗？</summary><p>不需要。电脑使用浏览器打开手机显示的局域网地址，再输入当前访问码即可。KimDrop 管理自身文件空间和获授权的相册，不访问其他 App 的私有数据。</p></details>
 </div>
 <div class="contact">
 <strong>联系开发者</strong>Kimball · <a href="mailto:bovvge@gmail.com">bovvge@gmail.com</a>

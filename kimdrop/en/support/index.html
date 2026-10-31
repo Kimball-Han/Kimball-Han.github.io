@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://kimball-han.github.io/kimdrop/support/">
 <link rel="icon" type="image/png" href="/assets/kimdrop/icon.png">
 <link rel="apple-touch-icon" href="/assets/kimdrop/icon.png">
-<link rel="stylesheet" href="/assets/kimdrop.css">
+<link rel="stylesheet" href="/assets/kimdrop.css?v=120-20261031">
 <meta property="og:title" content="KimDrop · Support">
 <meta property="og:description" content="KimDrop Connection troubleshooting, permissions, frequently asked questions and developer contact.">
 <meta property="og:type" content="website">
@@ -37,42 +37,25 @@
 <div class="page-head">
 <p class="eyebrow">HERE TO HELP</p>
 <h1>A little help,<br>when you need it.</h1>
-<p class="lede">Start with your Wi-Fi network, the current address and app permissions. Find answers below.</p>
+<p class="lede">Help with connecting, photo backups, file transfers and playback. Updated for the 1.2.0 features.</p>
 </div>
-<article class="article">
+<article class="article"><p class="release-note">The App Store currently offers 1.1.0. This page previews the upcoming 1.2.0 features; some features require that update.</p>
 <div class="faq">
-<details open>
-<summary>The browser cannot open the address.</summary>
-<p>Connect both devices to the same Wi-Fi, allow Local Network access for KimDrop in iOS Settings, and keep the app in the foreground. Use the complete http:// address and port shown in the app. Guest networks, client isolation, VPNs or firewalls may block local connections. Network changes can change the address.</p>
-</details>
-<details>
-<summary>My access code expired or I was signed out.</summary>
-<p>Restarting sharing generates a new random code. Automatic locking, session revocation or expiry can also end authorization. Enter the current code displayed on iPhone. After repeated incorrect attempts, wait for the indicated retry period.</p>
-</details>
-<details>
-<summary>Some photos are missing.</summary>
-<p>Check Photos access in KimDrop Settings. With limited permission, only selected photos are available. Adjust the selection in iOS Settings if needed. Originals stored only in iCloud may need an internet connection for Apple Photos to retrieve them. Denying Photos access does not prevent app-file transfers.</p>
-</details>
-<details>
-<summary>Upload or delete controls are unavailable.</summary>
-<p>Check browser read-only, app-file write and photo-deletion permissions in Settings. Photo deletion also requires confirmation on iPhone. These settings restrict browser actions, not local actions inside the iPhone app.</p>
-</details>
-<details>
-<summary>Transfers stopped in the background.</summary>
-<p>iOS may suspend background apps. Keep KimDrop in the foreground until the task finishes. When you return, check the result and retry incomplete transfers as needed.</p>
-</details>
-<details>
-<summary>A document or video will not open.</summary>
-<p>A file that can be transferred may not be previewable. Playback and preview depend on format, codec, file integrity and system support. Use the system share menu to open it in another installed app. RAR support is for extraction, not RAR creation.</p>
-</details>
-<details>
-<summary>How do I disconnect or remove data?</summary>
-<p>Tap Stop Sharing to end current browser sessions, or manage sessions in Settings. Delete app files to remove their local copies. Photo deletion requires system confirmation. Downloads already saved on a computer must be removed there. Clear browser site data to remove local browser storage and caches.</p>
-</details>
-<details>
-<summary>Do I need an account, subscription or desktop app?</summary>
-<p>No KimDrop account or desktop installation is required. The app has no subscriptions or in-app purchases. Availability and price will be shown on its App Store page when released.</p>
-</details>
+<details open><summary>The browser cannot open the address.</summary><p>Connect both devices to the same trusted Wi-Fi, or connect your computer to the phone’s Personal Hotspot. Allow Local Network access for KimDrop in system settings and keep the app in the foreground. Use the complete current http:// address and port. Guest networks, client isolation, VPNs or firewalls may block local connections.</p></details>
+<details><summary>The kimdropxxxx.local address does not open.</summary><p>Local name resolution is not supported by every computer or network. Use the IP address and port displayed alongside it. You can choose a custom name under Settings → Service; choose another if it conflicts. After a network change, check the current address in the app.</p></details>
+<details><summary>Can I use Personal Hotspot without a router?</summary><p>Yes. Enable Personal Hotspot on your iPhone, connect your computer, then return to KimDrop and start sharing. Use the hotspot address shown in the app. Local files do not pass through a developer cloud; Apple services such as retrieving iCloud originals may still use the internet.</p></details>
+<details><summary>How do I back up my photo library?</summary><p>After connecting, open Phone Photos in the browser, filter by album, date or type, and open the photo export assistant. Plan an export for selected items or the current filter, then download monthly packages of original photos, videos and Live Photo stills and companion clips. Retry failed items separately.</p></details>
+<details><summary>Does confirming an export check files on my computer?</summary><p>No. Save and check the actual files first, then confirm the export. Later incremental exports skip confirmed, unchanged items. The record stays on your phone and does not replace checking the files. You start each backup manually; there are no automatic, scheduled or background backups.</p></details>
+<details><summary>Some photos are missing or originals will not download.</summary><p>Limited Photos permission makes only authorised items available. Adjust the selection in system settings. Apple Photos may need an internet connection to retrieve iCloud-only originals. Check the network and permission before retrying. Denying Photos access does not prevent app-file transfers.</p></details>
+<details><summary>How do I transfer whole folders or download in batches?</summary><p>Choose or drag a folder into the browser’s App Files page to upload it with its structure intact. Select several files and folders to download one ZIP. Folder dragging, preview and playback support depend on your browser.</p></details>
+<details><summary>An upload stopped after locking the phone or switching apps.</summary><p>iOS may suspend background apps. Keep KimDrop in the foreground. Larger chunked uploads can reconnect and resume; choose Continue Upload if they fail. After refreshing you may need to select the same files again. Retry incomplete smaller transfers and always check the final task result.</p></details>
+<details><summary>How do I import and play study audio or video?</summary><p>Transfer your own study audio, lectures or videos into KimDrop and open compatible files. Local audio supports background playback, Lock Screen and Control Centre controls. Put a matching LRC file in the same folder for synchronised text. No study recordings or course content are supplied.</p></details>
+<details><summary>A video or archive will not open.</summary><p>A file that can be transferred may not be previewable or playable. Support depends on format, codec, file integrity and system capability. Use the system share sheet to open it in another installed app. RAR support is for extraction, not creating RAR archives.</p></details>
+<details><summary>Where do items sent through the share sheet go?</summary><p>Choose KimDrop in another app’s share sheet and send to Notes or a selected folder. Open KimDrop to complete the import. Failed items remain for a later retry; if the destination folder was deleted, files go to the app’s file root.</p></details>
+<details><summary>Does deleting a Notes message also delete its file?</summary><p>The option to delete the file is off by default when you delete an attachment message. Leave it off to keep the original. If selected, other references show that the file was deleted. Read the confirmation before clearing history. Notes no longer offers age-based attachment cleanup.</p></details>
+<details><summary>Can I restore deleted app files?</summary><p>Files and folders deleted through App or Web file management go to Trash for 30 days before automatic permanent removal. Restore them from the App file menu or Web file toolbar, or delete them permanently earlier. Photos are handled by the system; manage computer copies separately.</p></details>
+<details><summary>Upload or delete controls are disabled, or my code no longer works.</summary><p>Check read-only, file-change and photo-deletion permissions. Photo deletion also requires phone confirmation. Use the current code shown on your phone. Automatic locking, session revocation or expiry may require authorisation again. After repeated incorrect codes, wait for the retry time shown.</p></details>
+<details><summary>Do I need a desktop app or an account?</summary><p>No. Open the phone’s local address in your computer browser and enter its current access code. KimDrop manages its own file storage and authorised photos, not other apps’ private data.</p></details>
 </div>
 <div class="contact">
 <strong>Contact the developer</strong>Kimball · <a href="mailto:bovvge@gmail.com">bovvge@gmail.com</a>

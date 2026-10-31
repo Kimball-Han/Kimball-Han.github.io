@@ -1,0 +1,71 @@
+{
+  "version": "1.2.0",
+  "updated": "2026-10-31",
+  "note": "Web-optimised copies of the reviewed ASO artwork. Compositions include genuine App/browser captures, not live controls.",
+  "files": [
+    {
+      "file": "zh-Hans-overview.webp",
+      "width": 1600,
+      "height": 1067,
+      "source": "creative-assets/zh-Hans/search-results.png",
+      "source_sha256": "981e65358c388ef07409b4c408ab86fef2d577bb29de82d68eb6d11516bc30aa",
+      "sha256": "a4858f4fdab61706b369ff0a79b4116cffb9cc440b5393a1b9f622be6b9d72f1"
+    },
+    {
+      "file": "zh-Hans-01-transfer.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/zh-Hans/01-transfer.png",
+      "source_sha256": "a6c991009983584092590a31ccfccde97a9bfc0d4e5e59ee63b15292984952b2",
+      "sha256": "2a9c9eec381fae7abf8accea6205b2fa5ff86c4539b855bcda37df48eb3f211b"
+    },
+    {
+      "file": "zh-Hans-02-backup.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/zh-Hans/02-backup.png",
+      "source_sha256": "cd027cdfe0c13ab76658800846e1f7496d491db9e500292160a3cacf7cb02b15",
+      "sha256": "a3bf7f47fd183fa66b5bf6235faf05ac8301e20d8d77b7ee052c6f40d2121786"
+    },
+    {
+      "file": "zh-Hans-05-media.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/zh-Hans/05-media.png",
+      "source_sha256": "6368bcc28d291d422a01c59763e98d71d25a7047f353241a85ae43181e4e4424",
+      "sha256": "339452b66db17adc606f8c0be8cf72f79fe632817b98c306c4146b0b9d42b066"
+    },
+    {
+      "file": "en-GB-overview.webp",
+      "width": 1600,
+      "height": 1067,
+      "source": "creative-assets/en-GB/search-results.png",
+      "source_sha256": "f176fe22ec0916852754c4ab2c72262290a7516a81f1e712f74958d3bb85ca59",
+      "sha256": "419652dc84d977dfd909b230a73d91255461ce346a6d6ac917d14cc5e5f7077a"
+    },
+    {
+      "file": "en-GB-01-transfer.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/en-GB/01-transfer.png",
+      "source_sha256": "08b606df418b3978edc7beb51436860a7af371d7642a7792d1fb86a4ebc571c6",
+      "sha256": "4ebe03ee6feb7fcd7a3e69e6a4c183a79ac1e6dee5dff7d90b694e28bf0fe972"
+    },
+    {
+      "file": "en-GB-02-backup.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/en-GB/02-backup.png",
+      "source_sha256": "bf19cd57e72211bacc1ae12fb0b724ddd7299091f342a2cdd1bfb4f6d179c965",
+      "sha256": "f2ee8ef085379e3dc6aac7385ce80beb33a0415cc1ddd95beac9e86fbab326c5"
+    },
+    {
+      "file": "en-GB-05-media.webp",
+      "width": 720,
+      "height": 1564,
+      "source": "screenshots/iphone-6.9/en-GB/05-media.png",
+      "source_sha256": "6ebaf0ea82efe2ababc7cf500d626103c8a4074005f11b48fa5787ace4bb3432",
+      "sha256": "f767dcad480ecc83e3d917dcfde07d11fc8ef8f13ce997d1c28f3fe80a09e6a9"
+    }
+  ]
+}
